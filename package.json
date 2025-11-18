@@ -1,0 +1,25 @@
+{
+  "name": "sonarqube-github-action-demo",
+  "version": "1.0.0",
+  "description": "Демо-репозиторий интеграции SonarQube с GitHub Actions",
+  "main": "example-code.js",
+  "scripts": {
+    "test": "jest --coverage",
+    "test:watch": "jest --watch",
+    "lint": "eslint .",
+    "sonar": "sonar-scanner"
+  },
+  "keywords": [
+    "sonarqube",
+    "github-actions",
+    "ci-cd",
+    "code-quality"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^8.56.0",
+    "jest": "^29.7.0"
+  }
+}
+

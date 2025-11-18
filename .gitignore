@@ -1,0 +1,33 @@
+# Environment variables
+.env
+
+# Docker volumes
+data/
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (если есть примеры кода)
+node_modules/
+npm-debug.log*
+
+# Python (если есть примеры кода)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Coverage reports
+coverage/
+*.lcov
+.coverage
+htmlcov/
+

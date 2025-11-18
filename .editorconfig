@@ -1,0 +1,56 @@
+# EditorConfig для единообразия стиля кода
+# https://editorconfig.org
+
+root = true
+
+# Для всех файлов
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# YAML файлы
+[*.{yml,yaml}]
+indent_style = space
+indent_size = 2
+
+# JSON файлы
+[*.json]
+indent_style = space
+indent_size = 2
+
+# JavaScript/TypeScript
+[*.{js,ts,jsx,tsx}]
+indent_style = space
+indent_size = 2
+
+# Python
+[*.py]
+indent_style = space
+indent_size = 4
+max_line_length = 100
+
+# Shell скрипты
+[*.sh]
+indent_style = space
+indent_size = 4
+
+# Markdown
+[*.md]
+trim_trailing_whitespace = false
+max_line_length = off
+
+# Makefile - обязательно tabs!
+[Makefile]
+indent_style = tab
+
+# Docker
+[Dockerfile]
+indent_style = space
+indent_size = 2
+
+[docker-compose*.yml]
+indent_style = space
+indent_size = 2
+
